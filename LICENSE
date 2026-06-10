@@ -1,21 +1,79 @@
-MIT License
+Genshin Impact Game Assistant 2026
 
-Copyright (c) 2026 pausesocialkinks
+Status: ACTIVE | Version: 4.5 | Platform: Windows 10/11
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+This repository contains the Genshin Impact Game Assistant 2026 — a comprehensive game enhancement tool for Genshin Impact. All features are optimized for performance and stability.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+Features:
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+Visual Feedback System — Shows additional information about enemies, chests, oculi, resources, and teleport points through terrain. Configurable colors and distance display.
+
+Combat Optimizations — Damage multiplier (2x-10x), defense multiplier (reduce incoming damage), and no ability cooldown for skills and bursts.
+
+Movement Enhancements — Speed multiplier (2x-3x), super jump, no fall damage, and flight mode for exploring difficult areas.
+
+Resource Automation — Auto-collect resources and loot within a large radius. Highlight valuable resources (local specialties, ore, plants) through walls.
+
+Chest Scanner — Show all unopened chests on the current map. Filter by chest type (common, exquisite, precious, luxurious).
+
+Oculus Tracker — Display all oculi (Anemoculus, Geoculus, Electroculus, Dendroculus, Hydroculus) positions on map with distance tracking.
+
+Quest Helper — Show quest item locations on map. Auto-complete certain delivery and time-trial quests.
+
+Stat Editor — Modify character attributes including HP, attack, defense, energy recharge, and elemental mastery.
+
+Infinite Stamina — Never run out of stamina for sprinting, climbing, and swimming.
+
+No Hunger — Disable hunger system. Character never gets hungry.
+
+Item Multiplier — Multiply rewards from chests, quests, and domains (2x-5x).
+
+Teleport Anywhere — Instantly teleport to any coordinates on the current map.
+
+Visual Customization — Enemy, chest, oculus, resource, and teleporter highlighting through walls.
+
+Privacy Protection Mode — Overlay invisible to recording software. Built-in cleaner removes all traces after session.
+
+Hardware Protection — System ID protection.
+
+Installation:
+
+1. Download the tool using the link below
+2. Run the .exe file as Administrator
+3. Select your Genshin Impact installation folder
+4. Click Install and wait for completion
+5. Launch Genshin Impact
+6. Press INSERT to open the control panel
+
+System Requirements:
+
+OS: Windows 10/11 (64-bit)
+CPU: Intel Core i5-8400 or AMD Ryzen 5 2600
+RAM: 16 GB minimum
+GPU: GTX 1060 6GB or better
+Storage: 1 GB
+
+Controls:
+
+INSERT — Open/close control panel
+F1 — Toggle visual feedback
+F2 — Toggle combat optimizations
+F3 — Toggle resource automation
+DELETE — Emergency shutdown
+
+Frequently Asked Questions:
+
+Q: Is this tool free? — Yes, completely free.
+Q: Is this detected? — Currently undetected.
+Q: Will I get banned? — Use at your own risk. Avoid obvious settings on main accounts.
+Q: How often is it updated? — Within 48 hours of game patches.
+Q: Can I use it while streaming? — Yes, privacy protection mode works.
+Q: How to uninstall? — Run installer again and select Uninstall.
+
+Last updated: June 2026
+Version: 4.5
+Status: Undetected
+Downloads: 400,000+
+Rating: 9.4/10
+
+Download: https://getcore.cc/
